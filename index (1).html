@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chandra Vyshnavi | Generative AI, Full Stack and Data Science</title>
+<meta name="description" content="Portfolio of Chandra Vyshnavi, B.Tech CSE student at MGIT Hyderabad building Generative AI, full-stack and data science projects.">
+<meta property="og:title" content="Chandra Vyshnavi | Portfolio">
+<meta property="og:description" content="Generative AI, full-stack and data science projects by a B.Tech CSE student at MGIT Hyderabad.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07060f;--panel:rgba(255,255,255,.055);--line:rgba(255,255,255,.12);--text:#eceaf7;--mute:#a29fbd;--violet:#8b5cf6;--cyan:#22d3ee;--pink:#f472b6;--grad:linear-gradient(110deg,var(--cyan),var(--violet) 50%,var(--pink))}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 1.02rem/1.65 "DM Sans",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Syne,"DM Sans",sans-serif;line-height:1.08}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6px}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:50}
+#glow{position:fixed;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(139,92,246,.22),transparent 65%);transition:opacity .3s}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:40;display:flex;gap:.2rem;padding:.35rem;border:1px solid var(--line);border-radius:999px;background:rgba(10,8,22,.7);backdrop-filter:blur(14px)}
+nav a{text-decoration:none;font-size:.88rem;padding:.4rem .85rem;border-radius:999px;color:var(--mute);transition:.2s}
+nav a:hover{color:#fff;background:var(--panel)}
+section{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:6.5rem 1.4rem 1rem}
+h2{font-size:clamp(1.9rem,4.5vw,2.8rem);margin-bottom:1.6rem}
+#hero{min-height:100svh;max-width:none;padding:0;display:grid;place-items:center;text-align:center;overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%}
+.hero-in{position:relative;padding:0 1.4rem;max-width:900px}
+.hello{color:var(--mute);margin-bottom:1rem}
+h1{font-size:clamp(3rem,10.5vw,7.4rem);font-weight:800;letter-spacing:-.03em;background:var(--grad);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 7s linear infinite}
+@keyframes flow{to{background-position:-200% 0}}
+.type{font:700 clamp(1.05rem,2.6vw,1.5rem) "DM Sans";margin:1.3rem 0 .8rem;min-height:2em}
+.type i{display:inline-block;width:2px;height:1.1em;background:var(--cyan);vertical-align:-.2em;margin-left:3px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.lede{color:var(--mute);max-width:560px;margin:0 auto 2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:.8rem 1.5rem;border-radius:12px;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(10px);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(139,92,246,.35)}
+.btn.main{background:var(--grad);color:#07060f;border:0}
+.cue{position:absolute;bottom:22px;left:50%;color:var(--mute);font-size:.8rem;transform:translateX(-50%)}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:2.4rem;align-items:start}
+.about p+p{margin-top:1rem}
+.stats{display:grid;gap:.8rem}
+.stat{padding:1.1rem 1.3rem;border:1px solid var(--line);border-radius:16px;background:var(--panel);backdrop-filter:blur(10px)}
+.stat b{display:block;font:800 2rem Syne;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--mute);font-size:.9rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+.group{padding:1.3rem;border:1px solid var(--line);border-radius:16px;background:var(--panel);backdrop-filter:blur(10px)}
+.group h3{font-size:1.05rem;margin-bottom:.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chips span{font-size:.84rem;padding:.28rem .7rem;border-radius:999px;border:1px solid var(--line);transition:.2s;cursor:default}
+.chips span:hover{border-color:var(--cyan);color:var(--cyan);transform:translateY(-2px)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:1.2rem}
+.card{position:relative;padding:1.6rem;border:1px solid var(--line);border-radius:20px;background:var(--panel);backdrop-filter:blur(12px);display:flex;flex-direction:column;gap:.9rem;transform-style:preserve-3d;transition:transform .15s,border-color .3s;will-change:transform}
+.card:hover{border-color:rgba(34,211,238,.55)}
+.card.hot{grid-column:1/-1;background:linear-gradient(135deg,rgba(139,92,246,.18),rgba(34,211,238,.08))}
+.card h3{font-size:1.4rem}
+.card p{color:var(--mute);font-size:.96rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto}
+.tags span{font-size:.78rem;color:var(--cyan);padding:.18rem .6rem;border-radius:6px;background:rgba(34,211,238,.1)}
+.card a.link{font-weight:700;text-decoration:none;color:var(--pink)}
+.card a.link:hover{text-decoration:underline}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.list{list-style:none;border-left:2px solid var(--line);padding-left:1.4rem}
+.list li{position:relative;padding-bottom:1.3rem}
+.list li::before{content:"";position:absolute;left:calc(-1.4rem - 6px);top:.55rem;width:10px;height:10px;border-radius:50%;background:var(--grad);box-shadow:0 0 12px var(--violet)}
+.list b{display:block}
+.list span{color:var(--mute);font-size:.93rem}
+form{display:grid;gap:.9rem;max-width:620px}
+input,textarea{width:100%;font:inherit;color:var(--text);padding:.85rem 1rem;border-radius:12px;border:1px solid var(--line);background:var(--panel)}
+input:focus,textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(34,211,238,.18)}
+textarea{min-height:130px;resize:vertical}
+button.btn{cursor:pointer;font:inherit;font-weight:700;justify-self:start;color:#07060f}
+.social{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.4rem}
+.social a{color:var(--mute)}
+.social a:hover{color:var(--cyan)}
+footer{position:relative;z-index:1;text-align:center;color:var(--mute);font-size:.85rem;padding:4rem 1rem 2.5rem}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:760px){.about,.two{grid-template-columns:1fr}nav{width:calc(100% - 20px)}nav a{padding:.4rem .5rem;font-size:.78rem}#glow{display:none}section{padding-top:5rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="bar"></div><div id="glow"></div>
+<nav aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
+
+<section id="hero" aria-label="Introduction">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <p class="hello">Hi, I'm</p>
+    <h1>Chandra Vyshnavi</h1>
+    <p class="type"><span id="typed"></span><i></i></p>
+    <p class="lede">B.Tech CSE student at MGIT Hyderabad. I build Generative AI tools, full-stack apps and data pipelines, and I'm looking for a software or AI/data internship.</p>
+    <div class="btns">
+      <a class="btn main" href="Chandra_Vyshnavi_Resume.pdf" download>Download resume</a>
+      <a class="btn" href="#projects">See my projects</a>
+      <a class="btn" href="https://github.com/vyshnavichandra7" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/vyshnavi-chandra-5925a2324" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <span class="cue">Move your cursor through the network</span>
+</section>
+
+<section id="about">
+  <h2 class="rv">I turn messy problems into working software.</h2>
+  <div class="about rv">
+    <div>
+      <p>I'm in my third year of B.Tech Computer Science and Engineering at MGIT, Hyderabad, with a 9.58 CGPA. I like projects where AI meets a real problem: support tickets that need smarter replies, railway linen that goes missing, or daily-wage workers who need fair access to jobs.</p>
+      <p>I've built with Django, Flask and Flutter, analysed data with Python and R, and worked with Docker and Kubernetes. I'm now going deeper into Generative AI, RAG and agentic AI.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>9.58</b><span>CGPA up to 4th semester</span></div>
+      <div class="stat"><b>4</b><span>projects across AI, web and data</span></div>
+      <div class="stat"><b>SIH</b><span>Smart India Hackathon internal round selection</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="rv">What I work with</h2>
+  <div class="skills rv">
+    <div class="group"><h3>Languages</h3><div class="chips"><span>Python</span><span>Java</span><span>C++</span><span>SQL and PL/SQL</span><span>R</span><span>Dart</span><span>JavaScript</span></div></div>
+    <div class="group"><h3>Web and apps</h3><div class="chips"><span>Django</span><span>Flask</span><span>Flutter</span><span>HTML and CSS</span><span>REST APIs</span></div></div>
+    <div class="group"><h3>AI and data</h3><div class="chips"><span>Generative AI</span><span>Agentic AI</span><span>Prompt Engineering</span><span>RAG</span><span>Machine Learning</span><span>NLP</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span></div></div>
+    <div class="group"><h3>DevOps and networks</h3><div class="chips"><span>Docker</span><span>Docker Compose</span><span>Kubernetes</span><span>Selenium</span><span>Git</span><span>Linux</span><span>Cisco Packet Tracer</span></div></div>
+    <div class="group"><h3>Core CS</h3><div class="chips"><span>DBMS</span><span>Operating Systems</span><span>Computer Networks</span><span>Algorithms</span><span>Data Structures</span><span>Software Engineering</span></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="rv">Things I've built</h2>
+  <div class="projects">
+    <article class="card hot rv">
+      <h3>GenAI Customer Support Analytics</h3>
+      <p>Turns raw support tickets into insight and answers. An NLP pipeline analyses each ticket, a RAG layer retrieves the right knowledge-base policy, Gemini drafts the reply, and an interactive Shiny dashboard shows the patterns.</p>
+      <div class="tags"><span>Gemini</span><span>RAG</span><span>NLP</span><span>R Shiny</span></div>
+    </article>
+    <article class="card rv">
+      <h3>Linova</h3>
+      <p>A smart railway linen management system built with Django. QR codes follow linen from issue to return so missing and damaged items are caught early, with analytics on where losses happen. Selected in the Smart India Hackathon internal round.</p>
+      <div class="tags"><span>Django</span><span>Python</span><span>QR tracking</span><span>Analytics</span></div>
+      <a class="link" href="https://github.com/vyshnavichandra7/LINOVA" target="_blank" rel="noopener">View code on GitHub</a>
+    </article>
+    <article class="card rv">
+      <h3>Karmiq</h3>
+      <p>A multilingual hiring platform that connects daily-wage workers and contractors directly, with no middlemen. Includes job posting, one-click applications, applicant tracking, real-time chat and location-based discovery in English, Telugu, Hindi and Tamil.</p>
+      <div class="tags"><span>Django</span><span>SQLite</span><span>JavaScript</span></div>
+      <a class="link" href="https://github.com/vyshnavichandra7/karmiq-website" target="_blank" rel="noopener">View code on GitHub</a>
+    </article>
+    <article class="card rv">
+      <h3>SyncStreak</h3>
+      <p>A habit app built around teams. Friends join a team, pick a habit and keep a shared streak going, with avatars, icebreakers and a dashboard that shows how the team is doing.</p>
+      <div class="tags"><span>Flask</span><span>JavaScript</span><span>Team streaks</span></div>
+      <a class="link" href="https://github.com/vyshnavichandra7/sync-streak" target="_blank" rel="noopener">View code on GitHub</a>
+    </article>
+  </div>
+</section>
+
+<section id="journey">
+  <h2 class="rv">Recognition and learning</h2>
+  <div class="two rv">
+    <div>
+      <ul class="list">
+        <li><b>Academic Excellence Award</b><span>2nd position in first year at MGIT</span></li>
+        <li><b>Smart India Hackathon</b><span>Selected in the internal round with Linova</span></li>
+        <li><b>Poster presentation award</b><span>College-level event</span></li>
+        <li><b>Hackathons</b><span>Participated in several, building prototypes with a team</span></li>
+      </ul>
+    </div>
+    <div>
+      <ul class="list">
+        <li><b>Oracle</b><span>Agentic AI certification</span></li>
+        <li><b>Cisco Networking Academy</b><span>Python Essentials 1 and 2</span></li>
+        <li><b>Cisco Networking Academy</b><span>Computer Networks</span></li>
+        <li><b>Cisco Networking Academy</b><span>Cisco Packet Tracer</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="rv">Let's build something together</h2>
+  <form class="rv" id="f">
+    <input id="n" placeholder="Your name" aria-label="Your name" required>
+    <input id="e" type="email" placeholder="Your email" aria-label="Your email" required>
+    <textarea id="m" placeholder="What would you like to talk about?" aria-label="Message" required></textarea>
+    <button class="btn main" type="submit">Send email</button>
+  </form>
+  <div class="social rv">
+    <a href="mailto:vyshnavichandra7@gmail.com">vyshnavichandra7@gmail.com</a>
+    <a href="https://www.linkedin.com/in/vyshnavi-chandra-5925a2324" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/vyshnavichandra7" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+<footer>Designed and built by Chandra Vyshnavi</footer>
+
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// scroll progress
+var bar=document.getElementById('bar');
+addEventListener('scroll',function(){var h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+// cursor glow
+var glow=document.getElementById('glow');
+addEventListener('pointermove',function(e){glow.style.transform='translate('+e.clientX+'px,'+e.clientY+'px)'});
+// typing
+var words=['Generative AI builder','Full stack developer','Data science learner'],t=document.getElementById('typed'),wi=0,ci=0,del=false;
+function tick(){var w=words[wi];if(reduce){t.textContent=words.join('  |  ');return}
+ t.textContent=w.slice(0,ci);
+ if(!del&&ci===w.length){del=true;return setTimeout(tick,1500)}
+ if(del&&ci===0){del=false;wi=(wi+1)%words.length}
+ ci+=del?-1:1;setTimeout(tick,del?35:70)}
+tick();
+// reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+// card tilt
+if(!reduce&&matchMedia('(hover:hover)').matches){document.querySelectorAll('.card').forEach(function(c){
+ c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(800px) rotateX('+(-y*7)+'deg) rotateY('+(x*9)+'deg) translateY(-4px)'});
+ c.addEventListener('pointerleave',function(){c.style.transform=''})})}
+// contact form -> mailto
+document.getElementById('f').addEventListener('submit',function(ev){ev.preventDefault();
+ var n=document.getElementById('n').value,e=document.getElementById('e').value,m=document.getElementById('m').value;
+ location.href='mailto:vyshnavichandra7@gmail.com?subject='+encodeURIComponent('Portfolio message from '+n)+'&body='+encodeURIComponent(m+'\n\nReply to: '+e)});
+// hero network
+var cv=document.getElementById('net'),cx=cv.getContext('2d'),W,H,P=[],mouse={x:-999,y:-999},cols=['#22d3ee','#8b5cf6','#f472b6'];
+function size(){var d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+ var n=Math.round(Math.min(110,W*H/11000));P=[];for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5,c:cols[i%3]})}
+size();addEventListener('resize',size);
+cv.parentNode.addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top});
+cv.parentNode.addEventListener('pointerleave',function(){mouse.x=mouse.y=-999});
+function frame(){cx.clearRect(0,0,W,H);
+ for(var i=0;i<P.length;i++){var p=P[i];
+  if(!reduce){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+   var dx=mouse.x-p.x,dy=mouse.y-p.y,d=Math.hypot(dx,dy);if(d<170&&d>1){p.x+=dx/d*1.4;p.y+=dy/d*1.4}}
+  cx.fillStyle=p.c;cx.beginPath();cx.arc(p.x,p.y,2,0,6.283);cx.fill();
+  for(var j=i+1;j<P.length;j++){var q=P[j],ax=p.x-q.x,ay=p.y-q.y,ad=ax*ax+ay*ay;
+   if(ad<16000){cx.strokeStyle='rgba(139,92,246,'+(1-ad/16000)*.5+')';cx.lineWidth=1;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}
+  var md=Math.hypot(mouse.x-p.x,mouse.y-p.y);
+  if(md<170){cx.strokeStyle='rgba(34,211,238,'+(1-md/170)*.8+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(mouse.x,mouse.y);cx.stroke()}}
+ if(!reduce)requestAnimationFrame(frame)}
+frame();
+})();
+</script>
+</body>
+</html>
